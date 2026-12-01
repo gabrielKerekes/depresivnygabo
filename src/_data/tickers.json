@@ -161,6 +161,13 @@
     "tags": ["ai", "tech"]
   },
   {
+    "symbol": "ANT",
+    "label": "ANT",
+    "name": "Anthropic",
+    "group": "akcie",
+    "tags": ["ai", "tech"]
+  },
+  {
     "symbol": "BRK-B",
     "label": "BRK-B",
     "name": "Berkshire Hathaway",
